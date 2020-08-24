@@ -42,3 +42,5 @@ https://stackoverflow.com/questions/55820690/karate-framework-retry-until-not-wo
 
 #replace functionality
 https://github.com/intuit/karate#replace
+
+https://stackoverflow.com/questions/57221562/is-there-karate-a-way-in-karate-dsl-to-implement-an-if-then-else-if-then-for-sc
